@@ -1,0 +1,85 @@
+# Página de Documentación: Parámetros Gráficos e Iconografía
+
+## Descripción General
+Esta página documenta el **uso estándar de iconos gráficos** dentro del sistema. Su objetivo es **unificar criterios visuales**, mejorar la experiencia de usuario (UX) y servir como referencia para desarrolladores, analistas funcionales y diseñadores UI/UX.
+
+Los iconos aquí listados se utilizan en:
+- Formularios
+- Tablas
+- Dashboards
+- Flujos operativos
+- Aplicaciones web y móviles
+
+El set de iconos está basado en **Font Awesome** y extensiones personalizadas (`fam-*`).
+
+---
+
+## Repositorio Oficial de Iconos
+El repositorio central de iconos utilizados en el sistema se encuentra en el siguiente enlace:
+
+🔗 **Repositorio de Iconos:**  
+https://oracleapex.com/ords/apex_pm/r/ut/icons
+
+Este repositorio debe ser la **fuente única de referencia** para:
+- Validar nombres de iconos
+- Identificar nuevas clases disponibles
+- Mantener consistencia visual entre módulos
+- Evitar duplicidad o uso incorrecto de iconos
+
+---
+
+## Convenciones Generales
+- Los iconos representan **acciones, entidades o estados**.
+- Pueden combinarse múltiples iconos para indicar **estado + contexto**.
+- Las clases `fam-is-success`, `fam-is-warning`, etc., representan **estados semánticos**.
+
+---
+
+## Catálogo de Iconos
+
+| Uso                     | Icono / Clase CSS |
+|-------------------------|-------------------|
+| Almacén                 | `fa-store` |
+| Asignación de Precios   | `fa-tags` |
+| Cantidad de Item        | `fa-cubes` |
+| Cantidad Asignada       | `fa-cubes fam-check fam-is-success` |
+| Cliente                 | `fa-user` |
+| Comentarios             | `fa-comment-o` |
+| Creador                 | `fa-user` |
+| Dirección               | `fa-flag-pennant` |
+| Empacado                | `fa-package` |
+| Entrega                 | `fa-package` |
+| Enviado                 | `fa-truck` |
+| Estado                  | `fa-timeline-arrow` |
+| Fecha de Cierre         | `fa-calendar-lock` |
+| Fecha de Publicación    | `fa-calendar-check-o` |
+| Fecha de Recepción      | `fa-calendar-arrow-down` |
+| Logo                    | `fa-photo` |
+| Mapa                    | `fa-map-o` |
+| Pedido                  | `fa-ai-sparkle-generate-document` |
+| Pendientes de Recibir   | `fa-traffic-light-stop` |
+| Proveedor               | `fa-hand-money-bag` |
+| Producto                | `fa-package` |
+| Picking                 | `fa-clipboard-check` |
+| Publicación de Producto | `fa-bullhorn` |
+| Punto de Entrega        | `fa-map-marker-shine-o` |
+| Renglón                 | `fa-code-group` |
+| Marca                   | `fa-tags` |
+| Recibido                | `fa-home` |
+| Recibidos               | `fa-home` |
+| Suministro Acordado     | `fa-handshake-o` |
+| Sin Cantidad            | `fa-cubes fam-clock fam-is-warning` |
+| Sin Precio              | `fa-tags fam-clock fam-is-warning` |
+| Monitor                 | `fa-desktop` |
+| Ubicación de Producto   | `fa-map-marker-shine-o` |
+| Web                     | `fa-globe` |
+
+---
+
+## Ejemplos de Uso en UI
+
+```html
+<i class="fa fa-cubes fam-clock fam-is-warning"></i> Sin cantidad
+<i class="fa fa-tags fam-clock fam-is-warning"></i> Sin precio
+<i class="fa fa-cubes fam-check fam-is-success"></i> Cantidad asignada
+<i class="fa fa-truck"></i> Enviado
