@@ -43,6 +43,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Asignación de Precios   | `fa-tags` |
 | Cantidad de Item        | `fa-cubes` |
 | Cantidad Asignada       | `fa-cubes fam-check fam-is-success` |
+| Cantidad disponible     | `fa-cubes fam-clock fam-is-success` |
 | Cliente                 | `fa-user` |
 | Comentarios             | `fa-comment-o` |
 | Creador                 | `fa-user` |
