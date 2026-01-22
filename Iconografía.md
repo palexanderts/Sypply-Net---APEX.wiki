@@ -41,11 +41,12 @@ Este repositorio debe ser la **fuente única de referencia** para:
 |-------------------------|-------------------|
 | Almacén                 | `fa-store` |
 | Asignación de Precios   | `fa-tags` |
-| Cantidad de Item        | `fa-cubes` |
 | Cantidad Asignada       | `fa-cubes fam-check fam-is-success` |
+| Cantidad de Item        | `fa-cubes` |
 | Cantidad disponible     | `fa-cubes fam-clock fam-is-success` |
 | Cliente                 | `fa-user` |
 | Comentarios             | `fa-comment-o` |
+| Compañia                | `fa-building-o` |
 | Creador                 | `fa-user` |
 | Dirección               | `fa-flag-pennant` |
 | Empacado                | `fa-package` |
@@ -57,24 +58,24 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Fecha de Recepción      | `fa-calendar-arrow-down` |
 | Logo                    | `fa-photo` |
 | Mapa                    | `fa-map-o` |
+| Marca                   | `fa-tags` |
+| Monitor                 | `fa-desktop` |
 | Pedido                  | `fa-ai-sparkle-generate-document` |
 | Pendientes de Recibir   | `fa-traffic-light-stop` |
-| Proveedor               | `fa-hand-money-bag` |
-| Producto                | `fa-package` |
 | Picking                 | `fa-clipboard-check` |
+| Producto                | `fa-package` |
+| Proveedor               | `fa-hand-money-bag` |
 | Publicación de Producto | `fa-bullhorn` |
 | Punto de Entrega        | `fa-map-marker-shine-o` |
-| Renglón                 | `fa-code-group` |
-| Marca                   | `fa-tags` |
 | Recibido                | `fa-home` |
 | Recibidos               | `fa-home` |
-| Suministro Acordado     | `fa-handshake-o` |
+| Renglón                 | `fa-code-group` |
 | Sin Cantidad            | `fa-cubes fam-clock fam-is-warning` |
 | Sin Precio              | `fa-tags fam-clock fam-is-warning` |
-| Monitor                 | `fa-desktop` |
+| Suministro Acordado     | `fa-handshake-o` |
 | Ubicación de Producto   | `fa-map-marker-shine-o` |
 | Web                     | `fa-globe` |
-|Compañia | `fa-building-o` |
+
 
 ---
 
