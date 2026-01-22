@@ -74,6 +74,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Monitor                 | `fa-desktop` |
 | Ubicación de Producto   | `fa-map-marker-shine-o` |
 | Web                     | `fa-globe` |
+|Compañia | `fa-building-o` |
 
 ---
 
