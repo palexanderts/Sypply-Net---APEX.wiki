@@ -47,6 +47,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Cliente                 | `fa-user` |
 | Comentarios             | `fa-comment-o` |
 | Compañia                | `fa-building-o` |
+| Css                     | `fa-code` |
 | Creador                 | `fa-user` |
 | Dirección               | `fa-flag-pennant` |
 | Empacado                | `fa-package` |
@@ -75,6 +76,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Suministro Acordado     | `fa-handshake-o` |
 | Ubicación de Producto   | `fa-map-marker-shine-o` |
 | Web                     | `fa-globe` |
+
 
 
 ---
