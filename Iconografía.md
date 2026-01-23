@@ -50,6 +50,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Css                     | `fa-code` |
 | Creador                 | `fa-user` |
 | Dirección               | `fa-flag-pennant` |
+| E-Comerce               | `fa-store` |
 | Empacado                | `fa-package` |
 | Entrega                 | `fa-package` |
 | Enviado                 | `fa-truck` |
