@@ -58,6 +58,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Fecha de Cierre         | `fa-calendar-lock` |
 | Fecha de Publicación    | `fa-calendar-check-o` |
 | Fecha de Recepción      | `fa-calendar-arrow-down` |
+| Image                   | `fa-image` |
 | Link Ref                | `fa-file-brackets` |
 | Logo                    | `fa-photo` |
 | Mapa                    | `fa-map-o` |
@@ -78,8 +79,6 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Suministro Acordado     | `fa-handshake-o` |
 | Ubicación de Producto   | `fa-map-marker-shine-o` |
 | Web                     | `fa-globe` |
-
-
 
 
 ---
