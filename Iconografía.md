@@ -36,7 +36,6 @@ Este repositorio debe ser la **fuente única de referencia** para:
 ---
 
 ## Catálogo de Iconos
-
 | Uso                     | Icono / Clase CSS |
 |-------------------------|-------------------|
 | Almacén                 | `fa-store` |
@@ -44,6 +43,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Cantidad Asignada       | `fa-cubes fam-check fam-is-success` |
 | Cantidad de Item        | `fa-cubes` |
 | Cantidad disponible     | `fa-cubes fam-clock fam-is-success` |
+| Categoría de producto   | `fa-network-triangle` |
 | Cliente                 | `fa-user` |
 | Comentarios             | `fa-comment-o` |
 | Compañia                | `fa-building-o` |
@@ -79,7 +79,6 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Suministro Acordado     | `fa-handshake-o` |
 | Ubicación de Producto   | `fa-map-marker-shine-o` |
 | Web                     | `fa-globe` |
-
 
 ---
 
