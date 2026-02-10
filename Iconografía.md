@@ -48,6 +48,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Cliente                   | `fa-user` |
 | Comentarios               | `fa-comment-o` |
 | Compañia                  | `fa-building-o` |
+| Configuración             | `fa-gear` |
 | Configuración Logistica   | `fa-line-map` |
 | Creador                   | `fa-user` |
 | Css                       | `fa-code` |
@@ -62,6 +63,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Fecha de Publicación      | `fa-calendar-check-o` |
 | Fecha de Recepción        | `fa-calendar-arrow-down` |
 | Formulario                | `fa-forms` |
+| Gestionar                 | `fa-folder-edit` |
 | Image                     | `fa-image` |
 | Link Ref                  | `fa-file-brackets` |
 | Logo                      | `fa-photo` |
