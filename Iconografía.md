@@ -40,7 +40,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Uso                       | Icono / Clase CSS |
 |---------------------------|-------------------|
 | Almacén                   | `fa-store` |
-| Asignación de Precios     | `fa-tags` |
+| Asginación de Precios     | `fa-tags` |
 | Cantidad Asignada         | `fa-cubes fam-check fam-is-success` |
 | Cantidad de Item          | `fa-cubes` |
 | Cantidad disponible       | `fa-cubes fam-clock fam-is-success` |
@@ -49,13 +49,14 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Comentarios               | `fa-comment-o` |
 | Compañia                  | `fa-building-o` |
 | Configuración Logistica   | `fa-line-map` |
-| Css                       | `fa-code` |
 | Creador                   | `fa-user` |
+| Css                       | `fa-code` |
 | Dirección                 | `fa-flag-pennant` |
 | E-Comerce                 | `fa-store` |
 | Empacado                  | `fa-package` |
 | Entrega                   | `fa-package` |
 | Enviado                   | `fa-truck` |
+| Escasez de Productos      | `fa-package fa-anim-vertical-shake fam-minus fam-is-warning` |
 | Estado                    | `fa-timeline-arrow` |
 | Fecha de Cierre           | `fa-calendar-lock` |
 | Fecha de Publicación      | `fa-calendar-check-o` |
