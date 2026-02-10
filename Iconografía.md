@@ -39,8 +39,9 @@ Este repositorio debe ser la **fuente única de referencia** para:
 
 | Uso                       | Icono / Clase CSS |
 |---------------------------|-------------------|
+| Aplicar                   | `fa-check` |
 | Almacén                   | `fa-store` |
-| Asginación de Precios     | `fa-tags` |
+| Asignación de Precios     | `fa-tags` |
 | Cantidad Asignada         | `fa-cubes fam-check fam-is-success` |
 | Cantidad de Item          | `fa-cubes` |
 | Cantidad disponible       | `fa-cubes fam-clock fam-is-success` |
