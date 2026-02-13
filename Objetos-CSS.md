@@ -1,4 +1,4 @@
-### message-box
+## message-box
 **Nombre:** message-box  
 **Caso de uso:** Contenedor para mensajes informativos o explicativos.  
 **Etiquetas:** contenedor, mensajes, panel, info, layout
@@ -15,10 +15,8 @@
   box-shadow: 0 2px 6px rgba(0,0,0,0.05);
 }
 
-
-
-```markdown
-### indicators_inf
+```
+## indicators_inf
 **Nombre:** indicators_inf  
 **Caso de uso:** Indicadores en estado informativo o neutral.  
 **Etiquetas:** indicadores, info, estados, colores, alertas
@@ -29,10 +27,8 @@
   color: #003366 !important;
 }
 
-
-
-```markdown
-### indicators_warn
+```
+## indicators_warn
 **Nombre:** indicators_warn  
 **Caso de uso:** Indicadores en estado de advertencia o atención preventiva.  
 **Etiquetas:** indicadores, warning, alertas, estados, colores
@@ -43,10 +39,8 @@
   color: #663c00 !important;
 }
 
-
-
-```markdown
-### message-box h3
+```
+## message-box h3
 **Nombre:** message-box h3  
 **Caso de uso:** Título dentro del contenedor message-box.  
 **Etiquetas:** tipografia, titulos, mensajes, encabezados, layout
@@ -58,10 +52,8 @@
   color: #1e40af;
 }
 
-
-
-```markdown
-### message-box p
+```
+## message-box p
 **Nombre:** message-box p  
 **Caso de uso:** Texto descriptivo dentro del contenedor message-box.  
 **Etiquetas:** tipografia, texto, mensajes, contenido, layout
@@ -72,5 +64,4 @@
   font-size: 0.95rem;
   line-height: 1.4;
 }
-
-
+```
