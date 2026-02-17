@@ -65,9 +65,11 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Fecha de Publicación      | `fa-calendar-check-o` |
 | Fecha de Recepción        | `fa-calendar-arrow-down` |
 | Formulario                | `fa-forms` |
+| Funcionalidad de Sistema  | `fa-puzzle-piece` |
 | Gestionar                 | `fa-folder-edit` |
 | Image                     | `fa-image` |
 | Link Ref                  | `fa-file-brackets` |
+| Localidad de Recepción    | `fa-store` |
 | Logo                      | `fa-photo` |
 | Mapa                      | `fa-map-o` |
 | Marca                     | `fa-tags` |
@@ -89,6 +91,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo       | `fa-desktop` |
 | Ubicación de Producto     | `fa-map-marker-shine-o` |
 | Web                       | `fa-globe` |
+
 
 
 
