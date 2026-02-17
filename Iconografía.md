@@ -47,6 +47,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Cantidad disponible       | `fa-cubes fam-clock fam-is-success` |
 | Categoría de producto     | `fa-network-triangle` |
 | Cliente                   | `fa-user` |
+| Código de Producto        | `fa-hashtag` |
 | Comentarios               | `fa-comment-o` |
 | Compañia                  | `fa-building-o` |
 | Configuración             | `fa-gear` |
@@ -88,6 +89,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo       | `fa-desktop` |
 | Ubicación de Producto     | `fa-map-marker-shine-o` |
 | Web                       | `fa-globe` |
+
 
 
 
