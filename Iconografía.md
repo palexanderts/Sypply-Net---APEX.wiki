@@ -80,6 +80,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Punto de Entrega          | `fa-map-marker-shine-o` |
 | Recibido                  | `fa-home` |
 | Recibidos                 | `fa-home` |
+| Regla de Recepción        | `fa-timeline` |
 | Renglón                   | `fa-code-group` |
 | Sin Cantidad              | `fa-cubes fam-clock fam-is-warning` |
 | Sin Precio                | `fa-tags fam-clock fam-is-warning` |
@@ -87,6 +88,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo       | `fa-desktop` |
 | Ubicación de Producto     | `fa-map-marker-shine-o` |
 | Web                       | `fa-globe` |
+
 
 
 
