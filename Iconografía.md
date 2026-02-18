@@ -70,6 +70,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Image                     | `fa-image` |
 | Link Ref                  | `fa-file-brackets` |
 | Localidad de Recepción    | `fa-store` |
+| Logística de Productos    | `fa-th` |
 | Logo                      | `fa-photo` |
 | Mapa                      | `fa-map-o` |
 | Marca                     | `fa-tags` |
@@ -91,6 +92,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo       | `fa-desktop` |
 | Ubicación de Producto     | `fa-map-marker-shine-o` |
 | Web                       | `fa-globe` |
+
 
 
 
