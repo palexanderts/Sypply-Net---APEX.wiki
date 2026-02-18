@@ -37,61 +37,63 @@ Este repositorio debe ser la **fuente única de referencia** para:
 
 ## Catálogo de Iconos
 
-| Uso                       | Icono / Clase CSS |
-|---------------------------|-------------------|
-| Aplicar                   | `fa-check` |
-| Almacén                   | `fa-store` |
-| Asignación de Precios     | `fa-tags` |
-| Cantidad Asignada         | `fa-cubes fam-check fam-is-success` |
-| Cantidad de Item          | `fa-cubes` |
-| Cantidad disponible       | `fa-cubes fam-clock fam-is-success` |
-| Categoría de producto     | `fa-network-triangle` |
-| Cliente                   | `fa-user` |
-| Código de Producto        | `fa-hashtag` |
-| Comentarios               | `fa-comment-o` |
-| Compañia                  | `fa-building-o` |
-| Configuración             | `fa-gear` |
-| Configuración Logistica   | `fa-line-map` |
-| Creador                   | `fa-user` |
-| Css                       | `fa-code` |
-| Dirección                 | `fa-flag-pennant` |
-| E-Comerce                 | `fa-store` |
-| Empacado                  | `fa-package` |
-| Entrega                   | `fa-package` |
-| Enviado                   | `fa-truck` |
-| Escasez de Productos      | `fa-package fa-anim-vertical-shake fam-minus fam-is-warning` |
-| Estado                    | `fa-timeline-arrow` |
-| Fecha de Cierre           | `fa-calendar-lock` |
-| Fecha de Publicación      | `fa-calendar-check-o` |
-| Fecha de Recepción        | `fa-calendar-arrow-down` |
-| Formulario                | `fa-forms` |
-| Funcionalidad de Sistema  | `fa-puzzle-piece` |
-| Gestionar                 | `fa-folder-edit` |
-| Image                     | `fa-image` |
-| Link Ref                  | `fa-file-brackets` |
-| Localidad de Recepción    | `fa-store` |
-| Logística de Productos    | `fa-th` |
-| Logo                      | `fa-photo` |
-| Mapa                      | `fa-map-o` |
-| Marca                     | `fa-tags` |
-| Monitor                   | `fa-desktop` |
-| Pedido                    | `fa-ai-sparkle-generate-document` |
-| Pendientes de Recibir     | `fa-traffic-light-stop` |
-| Picking                   | `fa-clipboard-check` |
-| Producto                  | `fa-package` |
-| Proveedor                 | `fa-hand-money-bag` |
-| Publicación de Producto   | `fa-bullhorn` |
-| Punto de Entrega          | `fa-map-marker-shine-o` |
-| Recibido                  | `fa-home` |
-| Recibidos                 | `fa-home` |
-| Regla de Recepción        | `fa-timeline` |
-| Renglón                   | `fa-code-group` |
-| Sin Cantidad              | `fa-cubes fam-clock fam-is-warning` |
-| Sin Precio                | `fa-tags fam-clock fam-is-warning` |
-| Suministro Acordado       | `fa-handshake-o` |
-| Tipo de Dispositivo       | `fa-desktop` |
-| Ubicación de Producto     | `fa-map-marker-shine-o` |
-| Web                       | `fa-globe` |
+| Uso                           | Icono / Clase CSS |
+|-------------------------------|-------------------|
+| Aplicar                       | `fa-check` |
+| Almacén                       | `fa-store` |
+| Asignación de Precios         | `fa-tags` |
+| Cantidad Asignada             | `fa-cubes fam-check fam-is-success` |
+| Cantidad de Item              | `fa-cubes` |
+| Cantidad disponible           | `fa-cubes fam-clock fam-is-success` |
+| Categoría de producto         | `fa-network-triangle` |
+| Cliente                       | `fa-user` |
+| Código de Producto            | `fa-hashtag` |
+| Comentarios                   | `fa-comment-o` |
+| Compañia                      | `fa-building-o` |
+| Configuración                 | `fa-gear` |
+| Configuración Logistica       | `fa-line-map` |
+| Creador                       | `fa-user` |
+| Css                           | `fa-code` |
+| Dirección                     | `fa-flag-pennant` |
+| E-Comerce                     | `fa-store` |
+| Empacado                      | `fa-package` |
+| Entrega                       | `fa-package` |
+| Enviado                       | `fa-truck` |
+| Escasez de Productos          | `fa-package fa-anim-vertical-shake fam-minus fam-is-warning` |
+| Estado                        | `fa-timeline-arrow` |
+| Fecha de Cierre               | `fa-calendar-lock` |
+| Fecha de Publicación          | `fa-calendar-check-o` |
+| Fecha de Recepción            | `fa-calendar-arrow-down` |
+| Formulario                    | `fa-forms` |
+| Funcionalidad de Sistema      | `fa-puzzle-piece` |
+| Gestión de Órdenes de Venta   | `fa-cart-full` |
+| Gestionar                     | `fa-folder-edit` |
+| Image                         | `fa-image` |
+| Link Ref                      | `fa-file-brackets` |
+| Localidad de Recepción        | `fa-store` |
+| Logística de Productos        | `fa-th` |
+| Logo                          | `fa-photo` |
+| Mapa                          | `fa-map-o` |
+| Marca                         | `fa-tags` |
+| Monitor                       | `fa-desktop` |
+| Pedido                        | `fa-ai-sparkle-generate-document` |
+| Pendientes de Recibir         | `fa-traffic-light-stop` |
+| Picking                       | `fa-clipboard-check` |
+| Producto                      | `fa-package` |
+| Proveedor                     | `fa-hand-money-bag` |
+| Publicación de Producto       | `fa-bullhorn` |
+| Punto de Entrega              | `fa-map-marker-shine-o` |
+| Recibido                      | `fa-home` |
+| Recibidos                     | `fa-home` |
+| Regla de Recepción            | `fa-timeline` |
+| Renglón                       | `fa-code-group` |
+| Sin Cantidad                  | `fa-cubes fam-clock fam-is-warning` |
+| Sin Precio                    | `fa-tags fam-clock fam-is-warning` |
+| Suministro Acordado           | `fa-handshake-o` |
+| Tipo de Dispositivo           | `fa-desktop` |
+| Ubicación de Producto         | `fa-map-marker-shine-o` |
+| Web                           | `fa-globe` |
+
 
 
 
