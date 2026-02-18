@@ -42,6 +42,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Aplicar                            | `fa-check` |
 | Almacén                            | `fa-store` |
 | Asignación de Precios              | `fa-tags` |
+| Cadena de Suministro               | `fa-workflow` |
 | Cantidad Asignada                  | `fa-cubes fam-check fam-is-success` |
 | Cantidad de Item                   | `fa-cubes` |
 | Cantidad disponible                | `fa-cubes fam-clock fam-is-success` |
@@ -94,16 +95,6 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo                | `fa-desktop` |
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
 | Web                                | `fa-globe` |
-
-
-
-
-
-
-
-
-
-
 
 ---
 
