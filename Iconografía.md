@@ -98,6 +98,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Web                                | `fa-globe` |
 
 
+
 ---
 
 ## Ejemplos de Uso en UI
