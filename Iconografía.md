@@ -81,6 +81,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Pedido                             | `fa-ai-sparkle-generate-document` |
 | Pendientes de Recibir              | `fa-traffic-light-stop` |
 | Picking                            | `fa-clipboard-check` |
+| Preferencias de Formularios        | `fa-window-wrench` |
 | Producto                           | `fa-package` |
 | Proveedor                          | `fa-hand-money-bag` |
 | Publicación de Producto            | `fa-bullhorn` |
@@ -95,6 +96,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo                | `fa-desktop` |
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
 | Web                                | `fa-globe` |
+
 
 ---
 
