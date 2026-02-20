@@ -97,7 +97,9 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Suministro Acordado                | `fa-handshake-o` |
 | Tipo de Dispositivo                | `fa-desktop` |
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
+| Visitas Comerciales                | `fa-handshake-o` |
 | Web                                | `fa-globe` |
+
 
 
 
