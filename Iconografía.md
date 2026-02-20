@@ -67,6 +67,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Fecha de Recepción                 | `fa-calendar-arrow-down` |
 | Formulario                         | `fa-forms` |
 | Funcionalidad de Sistema           | `fa-puzzle-piece` |
+| Gestión de Clientes                | `fa-address-card-o` |
 | Gestión de Entregas a Clientes     | `fa-truck` |
 | Gestión de Órdenes de Venta        | `fa-cart-full` |
 | Gestionar                          | `fa-folder-edit` |
@@ -97,6 +98,7 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Tipo de Dispositivo                | `fa-desktop` |
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
 | Web                                | `fa-globe` |
+
 
 
 
