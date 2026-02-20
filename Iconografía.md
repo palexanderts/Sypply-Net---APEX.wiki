@@ -92,10 +92,12 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Renglón                            | `fa-code-group` |
 | Sin Cantidad                       | `fa-cubes fam-clock fam-is-warning` |
 | Sin Precio                         | `fa-tags fam-clock fam-is-warning` |
+| Soporte y Ayuda                    | `fa-user-headset` |
 | Suministro Acordado                | `fa-handshake-o` |
 | Tipo de Dispositivo                | `fa-desktop` |
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
 | Web                                | `fa-globe` |
+
 
 
 
