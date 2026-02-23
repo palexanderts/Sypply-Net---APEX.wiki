@@ -40,9 +40,11 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Uso                               | Icono / Clase CSS |
 |------------------------------------|-------------------|
 | Aplicar                            | `fa-check` |
+| Aplicar a Todo                     | `fa-layers` |
 | Almacén                            | `fa-store` |
 | Asignación de Precios              | `fa-tags` |
 | Cadena de Suministro               | `fa-workflow` |
+| Calendario de Visitas              | `fa-calendar-week` |
 | Cantidad Asignada                  | `fa-cubes fam-check fam-is-success` |
 | Cantidad de Item                   | `fa-cubes` |
 | Cantidad disponible                | `fa-cubes fam-clock fam-is-success` |
@@ -99,7 +101,6 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
 | Visitas Comerciales                | `fa-handshake-o` |
 | Web                                | `fa-globe` |
-
 
 
 
