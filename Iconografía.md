@@ -98,10 +98,10 @@ Este repositorio debe ser la **fuente única de referencia** para:
 | Soporte y Ayuda                    | `fa-user-headset` |
 | Suministro Acordado                | `fa-handshake-o` |
 | Tipo de Dispositivo                | `fa-desktop` |
+| TuRifa                             | `fa-ticket` |
 | Ubicación de Producto              | `fa-map-marker-shine-o` |
 | Visitas Comerciales                | `fa-handshake-o` |
 | Web                                | `fa-globe` |
-
 
 
 
